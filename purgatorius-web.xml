@@ -16,7 +16,6 @@
 
   <Support>https://github.com/killforby/purgatorius-web/issues</Support>
   <Project>https://github.com/killforby/purgatorius-web</Project>
-  <TemplateURL>https://raw.githubusercontent.com/killforby/purgatorius-web/main/templates/purgatorius-web.xml</TemplateURL>
   <ReadMe>https://raw.githubusercontent.com/killforby/purgatorius-web/main/UNRAID.md</ReadMe>
 
   <Category>Productivity: Tools:Utilities</Category>
